@@ -1,8 +1,9 @@
 name: Build VoidLink IPA
 
 on:
+  workflow_dispatch:
   push:
-    branches: [ "Integration" ]
+    branches: ["Integration"]
 
 jobs:
   build:
